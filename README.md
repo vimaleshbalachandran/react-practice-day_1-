@@ -37,7 +37,7 @@ This command installs all the required dependencies listed in `package.json`.
 
 ---
 
-## 📚 Packages Used
+#Packages Used
 
 ### Production Dependencies
 
@@ -210,4 +210,7 @@ If port `5173` is occupied, Vite automatically selects the next available port.
 | `npm run preview` | Preview production build |
 | `npm run lint` | Run ESLint |
 
+#Author
+
+https://github.com/vimaleshbalachandran/react-practice-day_1/
 ---
